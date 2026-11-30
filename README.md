@@ -106,6 +106,7 @@ Hierarchical overview of prompt compression methods and their downstream adaptio
     - [[LLMLingua](https://aclanthology.org/2023.emnlp-main.825/)] Compressing Prompts for Accelerated Inference of Large Language Models
     - [[LongLLMLingua](https://aclanthology.org/2024.acl-long.91/)] Accelerating and Enhancing LLMs in Long Context Scenarios via Prompt Compression
     - [[AdaComp](https://arxiv.org/abs/2409.01579)] Extractive Context Compression with Adaptive Predictor for Retrieval-Augmented Large Language Models
+    - [[Knowing When to Stop](https://arxiv.org/abs/2502.01025)] Efficient Context Processing via Latent Sufficiency Signals
 
   - Distillation Enhanced:
 
